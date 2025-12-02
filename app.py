@@ -3,7 +3,7 @@ import google.generativeai as genai
 import os
 
 # Set your API key
-os.environ["GOOGLE_API_KEY"] = "AIzaSyDYYNeicBbsf66lbLDLxbI2ovy5V-FrFKo"
+os.environ["GOOGLE_API_KEY"] = "Your google api key here .."
 genai.configure(api_key=os.environ["GOOGLE_API_KEY"])
 
 app = Flask(__name__)
